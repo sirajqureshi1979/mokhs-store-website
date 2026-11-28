@@ -11,8 +11,8 @@ interface OrderSectionProps {
 }
 
 // Orders are sent to this WhatsApp number (country code, no + or spaces)
-const WHATSAPP_NUMBER = '923000249960';
-const WHATSAPP_DISPLAY = '+92 300 0249960';
+const WHATSAPP_NUMBER = '1111111';
+const WHATSAPP_DISPLAY = '111111';
 
 export const OrderSection: React.FC<OrderSectionProps> = ({
   activeBottle,
