@@ -276,13 +276,7 @@ export const OrderSection: React.FC<OrderSectionProps> = ({
               Prepare WhatsApp Order
             </button>
 
-            {orderMessage && (
-              <div className="mt-4 rounded-xl border border-sky-400/35 bg-sky-400/8 p-4">
-                <p className="text-xs font-semibold text-sky-200">
-                  Your order is ready — tap “Send on WhatsApp” to send it to MOKHS ({WHATSAPP_DISPLAY}):
-                </p>
-                <pre className="mt-2 whitespace-pre-wrap font-mono text-xs leading-relaxed text-slate-200">
-                  {orderMessage}
+           
                 </pre>
                 <div className="mt-3 flex flex-wrap gap-2">
                   <a
